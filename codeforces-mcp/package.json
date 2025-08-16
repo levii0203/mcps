@@ -1,0 +1,22 @@
+{
+  "name": "codeforces-mcp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "npx tsc src/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.3",
+    "@types/node": "^24.3.0",
+    "axios": "^1.11.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2",
+    "zod": "^3.25.76"
+  }
+}
